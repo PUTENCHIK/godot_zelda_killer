@@ -79,7 +79,7 @@ func _perlin():
 	noise.fractal_type = FastNoiseLite.FRACTAL_FBM
 	noise.fractal_octaves = 3
 	noise.fractal_lacunarity = 2
-	noise.fractal_gain = 1
+	noise.fractal_gain = 2
 	noise.noise_type = FastNoiseLite.TYPE_PERLIN
 	
 	var map = zero_like(size)

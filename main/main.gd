@@ -6,5 +6,5 @@ func _ready() -> void:
 	var player = player_scene.instantiate()
 	GameWorld._set_player(player)
 	GameWorld._set_world($World)
-	GameWorld._load_level("forest")
+	GameWorld._load_level("maze")
 	$World.add_child(player)

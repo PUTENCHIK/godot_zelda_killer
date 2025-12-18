@@ -1,157 +1,10 @@
-[gd_scene load_steps=17 format=3 uid="uid://b5mh7ilw0e1i7"]
+[gd_scene load_steps=9 format=3 uid="uid://b5mh7ilw0e1i7"]
 
 [ext_resource type="AudioStream" uid="uid://dldx370200rcr" path="res://assets/sound/background_2.ogg" id="1_8jn3p"]
 [ext_resource type="Script" uid="uid://b3dacfr8ro1u1" path="res://scenes/world/random_forest.gd" id="1_bpy6v"]
-[ext_resource type="Texture2D" uid="uid://cj50d7kbdlaid" path="res://assets/tilesets/Water.png" id="2_k440o"]
-[ext_resource type="Texture2D" uid="uid://bh388m0ssef00" path="res://assets/tilesets/Grass.png" id="4_tvyim"]
-[ext_resource type="Texture2D" uid="uid://dbtqvlmwufwxo" path="res://assets/objects/grass_biom.png" id="5_euhvq"]
+[ext_resource type="TileSet" uid="uid://dfli0cv404ssv" path="res://resources/water.tres" id="3_uuut2"]
+[ext_resource type="TileSet" uid="uid://pmhev1kgmue2" path="res://resources/ground.tres" id="4_uuut2"]
 [ext_resource type="Texture2D" uid="uid://dsw2kcgym4i74" path="res://assets/objects/wood_bridge.png" id="6_uuut2"]
-
-[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1da0x"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bpy6v"]
-texture = ExtResource("2_k440o")
-0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
-1:0/0 = 0
-2:0/0 = 0
-3:0/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_tvyim"]
-physics_layer_0/collision_layer = 1
-physics_layer_0/physics_material = SubResource("PhysicsMaterial_1da0x")
-sources/0 = SubResource("TileSetAtlasSource_bpy6v")
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_euhvq"]
-texture = ExtResource("4_tvyim")
-0:0/0 = 0
-1:0/0 = 0
-2:0/0 = 0
-3:0/0 = 0
-4:0/0 = 0
-5:0/0 = 0
-6:0/0 = 0
-7:0/0 = 0
-8:0/0 = 0
-9:0/0 = 0
-0:1/0 = 0
-1:1/0 = 0
-2:1/0 = 0
-3:1/0 = 0
-4:1/0 = 0
-5:1/0 = 0
-6:1/0 = 0
-7:1/0 = 0
-8:1/0 = 0
-9:1/0 = 0
-0:2/0 = 0
-1:2/0 = 0
-2:2/0 = 0
-3:2/0 = 0
-4:2/0 = 0
-5:2/0 = 0
-6:2/0 = 0
-7:2/0 = 0
-8:2/0 = 0
-9:2/0 = 0
-10:2/0 = 0
-0:3/0 = 0
-1:3/0 = 0
-2:3/0 = 0
-3:3/0 = 0
-4:3/0 = 0
-5:3/0 = 0
-6:3/0 = 0
-7:3/0 = 0
-8:3/0 = 0
-9:3/0 = 0
-10:3/0 = 0
-0:4/0 = 0
-1:4/0 = 0
-2:4/0 = 0
-3:4/0 = 0
-4:4/0 = 0
-5:4/0 = 0
-6:4/0 = 0
-7:4/0 = 0
-8:4/0 = 0
-9:4/0 = 0
-0:5/0 = 0
-1:5/0 = 0
-2:5/0 = 0
-3:5/0 = 0
-4:5/0 = 0
-5:5/0 = 0
-6:5/0 = 0
-7:5/0 = 0
-8:5/0 = 0
-9:5/0 = 0
-0:6/0 = 0
-1:6/0 = 0
-2:6/0 = 0
-3:6/0 = 0
-4:6/0 = 0
-5:6/0 = 0
-6:6/0 = 0
-7:6/0 = 0
-8:6/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_uuut2"]
-physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_euhvq")
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uuut2"]
-texture = ExtResource("5_euhvq")
-5:0/0 = 0
-6:0/0 = 0
-7:0/0 = 0
-8:0/0 = 0
-5:1/0 = 0
-6:1/0 = 0
-7:1/0 = 0
-8:1/0 = 0
-0:2/0 = 0
-1:2/0 = 0
-2:2/0 = 0
-3:2/0 = 0
-4:2/0 = 0
-5:2/0 = 0
-6:2/0 = 0
-7:2/0 = 0
-8:2/0 = 0
-0:3/0 = 0
-1:3/0 = 0
-2:3/0 = 0
-3:3/0 = 0
-4:3/0 = 0
-5:3/0 = 0
-6:3/0 = 0
-7:3/0 = 0
-8:3/0 = 0
-5:4/0 = 0
-6:4/0 = 0
-7:4/0 = 0
-8:4/0 = 0
-0:0/size_in_atlas = Vector2i(1, 2)
-0:0/0 = 0
-0:0/0/y_sort_origin = 7
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-3, 5, 3, 5, 3, 9, 4, 9, 4, 10, 2, 10, 2, 11, 0, 11, 0, 12, -1, 12, -1, 11, -2, 11, -2, 10, -4, 10, -4, 9, -3, 9)
-1:0/size_in_atlas = Vector2i(2, 2)
-1:0/0 = 0
-1:0/0/y_sort_origin = 11
-1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, 10, -4, 8, 4, 8, 4, 12, 5, 12, 5, 13, 4, 13, 4, 14, 1, 14, 1, 15, -1, 15, -1, 14, -4, 14, -4, 13, -5, 13, -5, 12, -4, 12)
-3:0/size_in_atlas = Vector2i(2, 2)
-3:0/0 = 0
-3:0/0/y_sort_origin = 11
-3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
-0:4/size_in_atlas = Vector2i(2, 1)
-0:4/0 = 0
-2:4/size_in_atlas = Vector2i(3, 1)
-2:4/0 = 0
-
-[sub_resource type="TileSet" id="TileSet_1da0x"]
-physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_uuut2")
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_uuut2"]
 
@@ -189,14 +42,10 @@ parameters/looping = true
 [node name="World" type="Node2D" parent="."]
 
 [node name="Water" type="TileMapLayer" parent="World"]
-tile_set = SubResource("TileSet_tvyim")
+tile_set = ExtResource("3_uuut2")
 
 [node name="Ground" type="TileMapLayer" parent="World"]
-tile_set = SubResource("TileSet_uuut2")
-
-[node name="Trees" type="TileMapLayer" parent="World"]
-y_sort_enabled = true
-tile_set = SubResource("TileSet_1da0x")
+tile_set = ExtResource("4_uuut2")
 
 [node name="Bridges" type="TileMapLayer" parent="World"]
 tile_set = SubResource("TileSet_bowih")

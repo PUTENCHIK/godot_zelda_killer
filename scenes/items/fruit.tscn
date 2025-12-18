@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3 uid="uid://coayuxtr1savt"]
+
+[ext_resource type="Texture2D" uid="uid://birlqxis8cgim" path="res://assets/objects/plants.png" id="1_08g88"]
+[ext_resource type="Script" uid="uid://bq0bukvpetple" path="res://scenes/items/fruit.gd" id="1_elcm0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_elcm0"]
+radius = 9.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1i55q"]
+radius = 6.0
+
+[node name="Fruit" type="Node2D"]
+script = ExtResource("1_elcm0")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_08g88")
+region_enabled = true
+region_rect = Rect2(80, 16, 16, 16)
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CircleShape2D_elcm0")
+debug_color = Color(0.3171806, 0.62581086, 1.92523e-07, 0.41960785)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+shape = SubResource("CircleShape2D_1i55q")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]

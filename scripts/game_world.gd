@@ -3,6 +3,7 @@ extends Node
 @onready var levels = {
 	"meadown": "res://scenes/world/meadown.tscn",
 	"forest": "res://scenes/world/forest.tscn",
+	"maze": "res://scenes/world/maze.tscn"
 }
 
 var world: Node2D = null

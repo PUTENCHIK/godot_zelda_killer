@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://cb428sfqeo70u"]
+
+[ext_resource type="TileSet" uid="uid://dfli0cv404ssv" path="res://resources/water.tres" id="1_btcdm"]
+[ext_resource type="Script" uid="uid://b0u7q50iitik" path="res://scenes/world/maze.gd" id="1_m7bd6"]
+[ext_resource type="TileSet" uid="uid://pmhev1kgmue2" path="res://resources/ground.tres" id="2_m7bd6"]
+[ext_resource type="PackedScene" uid="uid://cdhrv1lu65am3" path="res://scenes/items/teleport.tscn" id="4_jh6gf"]
+[ext_resource type="PackedScene" uid="uid://coayuxtr1savt" path="res://scenes/items/fruit.tscn" id="5_4enfp"]
+
+[node name="Maze" type="Node2D"]
+script = ExtResource("1_m7bd6")
+
+[node name="World" type="Node2D" parent="."]
+
+[node name="Water" type="TileMapLayer" parent="World"]
+tile_set = ExtResource("1_btcdm")
+
+[node name="Ground" type="TileMapLayer" parent="World"]
+tile_set = ExtResource("2_m7bd6")
+
+[node name="Spawn" type="Marker2D" parent="."]
+position = Vector2(0, 20)
+
+[node name="Teleport" parent="." instance=ExtResource("4_jh6gf")]
+destination = "meadown"
+
+[node name="Fruit" parent="." instance=ExtResource("5_4enfp")]
+position = Vector2(26, 0)
